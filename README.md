@@ -48,6 +48,76 @@ Documenting my AI/ML learning journey — Python, NumPy, Pandas, Data Analysis, 
 - Extracting tables from multiple URLs
 - Collecting data from web pages without manually downloading CSV files
 
+### 8. Apply() and Lambda Functions
+
+- Applying NumPy functions to DataFrame columns using apply()
+
+ - Applying custom functions to DataFrame rows using axis=1
+
+- Understanding lambda functions (anonymous functions)
+
+- Using lambda functions with apply()
+
+- Converting height from centimetres to metres
+
+- Applying string operations using str.upper()
+
+- Working with datetime columns
+
+- Extracting year using .dt.year
+
+### 9.Pivot Tables
+
+- Creating summary tables using pivot_table()
+
+- Understanding index, columns, and values parameters
+
+- Applying aggregation functions such as sum, min, and mean
+
+- Grouping data based on multiple columns
+
+- Analysing supermarket sales based on Gender and Product Line
+
+- Understanding aggregation of duplicate combinations
+
+### 10. Pivot
+
+- Reshaping DataFrames using pivot()
+
+- Converting unique column values into separate columns
+
+- Understanding index, columns, and values
+
+- Reshaping GDP data based on Year and Country
+
+- Understanding the difference between pivot() and pivot_table()
+
+### 11. Creating Samples
+
+- Randomly selecting rows from a DataFrame using sample()
+
+- Selecting a fixed number of rows using n
+
+- Selecting a fraction of rows using frac
+
+- Reproducing random samples using random_state
+
+- Sampling with replacement using replace=True
+
+### 12.Copying DataFrames
+
+- Creating independent copies using copy()
+
+- Understanding deep copy and shallow copy
+
+- Using copy(deep=False)
+
+- Understanding assignment and reference behavior
+
+- Comparing changes between original and copied DataFrames
+
+- Understanding the inplace=True parameter
+
 ## 🛠️ Technologies & Tools
 - Python
 - NumPy
